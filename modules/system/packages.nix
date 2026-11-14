@@ -73,7 +73,10 @@
     comma
     jq
     jetbrains.idea
-
+    
+    # latex
+    texlive.combined.scheme-full
+    
     # applications
     discord-ptb
     spotify
@@ -86,7 +89,6 @@
     zip 
     unzip
     obsidian
-    texlive.combined.scheme-full
     nix-prefetch
     gimp 
     notion-app
@@ -100,6 +102,9 @@
     xhost
     xdotool
     alttab
+    whatsie
+    bluebubbles
+    xournalpp
   ];
 
   # Some programs need SUID wrappers, can be configured further or are

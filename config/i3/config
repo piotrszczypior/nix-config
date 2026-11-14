@@ -38,22 +38,22 @@ bindsym $mod+F10 exec --no-startup-id pactl set-sink-mute @DEFAULT_SINK@ toggle 
 #################
 # workspaces 
 #################
-set $main DP-0
-set $secondary HDMI-0
+set $main HDMI-0
+set $secondary DP-1
 
 exec_always --no-startup-id xrandr --output $secondary --auto --output $main --auto --right-of $secondary --primary
 
-workspace 1 output $main
-workspace 3 output $main
-workspace 5 output $main
-workspace 7 output $main
-workspace 9 output $main
-
-workspace 2 output $secondary
-workspace 4 output $secondary
-workspace 6 output $secondary
-workspace 8 output $secondary
+workspace 9 output $secondary
 workspace 10 output $secondary
+
+workspace 1 output $main
+workspace 2 output $main
+workspace 3 output $main
+workspace 4 output $main
+workspace 5 output $main
+workspace 6 output $main
+workspace 7 output $main
+workspace 8 output $main
 
 # Cycle through ws
 bindsym Ctrl+$mod+Right workspace next
