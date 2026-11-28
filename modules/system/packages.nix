@@ -1,6 +1,6 @@
 { config, pkgs, lib, ... }:
 {
-  # Install firefox.
+  # Firefox
   programs.firefox = {
     enable = true;
     package = pkgs.firefox-bin;
@@ -73,6 +73,8 @@
     comma
     jq
     jetbrains.idea
+    github-copilot-cli
+    wineWow64Packages.stable
     
     # latex
     texlive.combined.scheme-full
@@ -82,7 +84,6 @@
     spotify
     teams-for-linux
     google-chrome
-    wget
     sops
     tree
     seahorse
@@ -90,7 +91,6 @@
     unzip
     obsidian
     nix-prefetch
-    gimp 
     notion-app
     zoom-us
     claude-code
@@ -105,6 +105,7 @@
     whatsie
     bluebubbles
     xournalpp
+    proton-pass
   ];
 
   # Some programs need SUID wrappers, can be configured further or are

@@ -2,6 +2,7 @@
 {
     imports = [
         # system
+        ../../modules/system/aliases.nix
         ../../modules/system/boot.nix
         ../../modules/system/locale.nix
         ../../modules/system/network.nix
@@ -22,7 +23,5 @@
         ../../modules/programs/python.nix
         ../../modules/programs/nemo.nix
 
-        # aliases
-        ./aliases.nix
     ];
 }

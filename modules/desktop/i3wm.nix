@@ -53,7 +53,6 @@
     feh
     clipmenu
   ];
-# xsession.windowManager.i3.configFile = ./config;
-  # config
+
   # environment.etc."i3/config".source = ./../../config/i3/config;
 }

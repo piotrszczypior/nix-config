@@ -2,6 +2,7 @@
 {
     imports = [
         # system
+        ../../modules/system/aliases.nix
         ../../modules/system/boot.nix
         ../../modules/system/locale.nix
         ../../modules/system/network.nix

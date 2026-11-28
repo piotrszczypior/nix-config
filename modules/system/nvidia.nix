@@ -25,6 +25,15 @@
     cudaPackages.cuda_cudart
   ];
 
+  # CUDA for Python virtual envs (torch etc.). libcuda.so comes from the driver
+  # that matches the running kernel module, exposed under /run/opengl-driver/lib
+  # (hardware.graphics.enable) - do not point at a store path of nvidia_x11,
+  # it may be a different version than the loaded driver.
+  programs.bash.interactiveShellInit = ''
+    export LD_LIBRARY_PATH="/run/opengl-driver/lib''${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+    export CUDA_PATH="${pkgs.cudaPackages.cudatoolkit}"
+  '';
+
   hardware.nvidia = {
     modesetting.enable = true;
     powerManagement.enable = false;
