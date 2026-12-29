@@ -19,5 +19,8 @@
         ../../modules/programs/nano.nix
         ../../modules/programs/npm.nix
         ../../modules/programs/python.nix
+
+        # vpn
+        ../../modules/vpn/tuwien.nix
     ];
 }

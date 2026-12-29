@@ -23,5 +23,7 @@
         ../../modules/programs/python.nix
         ../../modules/programs/nemo.nix
 
+        # vpn
+        ../../modules/vpn/tuwien.nix
     ];
 }

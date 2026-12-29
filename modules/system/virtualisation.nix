@@ -6,8 +6,8 @@
 
   # users.users.piotrszczypior.extraGroups = [ "docker" ];
 
-  virtualisation.virtualbox.host.enable = true;
-  virtualisation.virtualbox.host.enableExtensionPack = true;
+  virtualisation.virtualbox.host.enable = false;
+  virtualisation.virtualbox.host.enableExtensionPack = false;
   users.extraGroups.vboxusers.members = [ "piotrszczypior" ];
   boot.kernelParams = [ "kvm.enable_virt_at_load=0" ];
 

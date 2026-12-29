@@ -1,13 +1,20 @@
 { config, pkgs, ... }:
 {
   # Enable networking
-  networking.networkmanager.enable = true;
+  networking.networkmanager = {
+    enable = true;
+    plugins = with pkgs; [
+      networkmanager-openconnect
+    ];
+  };
 
   # vpn
-  networking.firewall.checkReversePath = false; 
+  networking.firewall.checkReversePath = false;
   environment.systemPackages = with pkgs; [
-    wireguard-tools 
+    wireguard-tools
     proton-vpn
+    openconnect
+    vpn-slice
   ];
 
 

@@ -72,12 +72,13 @@
     codex
     comma
     jq
-    jetbrains.idea
-    github-copilot-cli
+    intellij-idea
+    antigravity-cli
+    bruno
     wineWow64Packages.stable
     
     # latex
-    texlive.combined.scheme-full
+    texliveFull
     
     # applications
     discord-ptb
@@ -103,9 +104,9 @@
     xdotool
     alttab
     whatsie
-    bluebubbles
     xournalpp
     proton-pass
+    localsend
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
